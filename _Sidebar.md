@@ -6,10 +6,10 @@
   - [[Editing the home page]]
   - [[Editing the press page]]
 2. [[ Create a new page ]]
+  - [[Layouts]]
+  - [[Using Prose]]
   - [[Front Matter Options]]
   - [[Globally available variables]]
   - Custom tags
     * [["readmore" tag]]
     * [["snapshot" tag]]
-  - Layouts
-    * [[White two-column petition]]
