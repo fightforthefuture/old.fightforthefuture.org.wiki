@@ -11,3 +11,5 @@
   - Custom tags
     * [["readmore" tag]]
     * [["snapshot" tag]]
+  - Layouts
+    * [[White two-column petition]]
