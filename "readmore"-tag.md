@@ -2,7 +2,7 @@
 
 To be used in situations where some text is hidden with a jump. For example,
 
-![Learn more…](site/img/documentation/readmore.png)
+![Learn more…](https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/readmore.png)
 
 Intended usage:
 
