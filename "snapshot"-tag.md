@@ -1,6 +1,6 @@
 For use in templates which include a skeumorphic photograph element. For example,
 
-![snapshot](../site/img/documentation/snapshot.png)
+![snapshot](../../site/img/documentation/snapshot.png)
 
 Intended usage:
 
