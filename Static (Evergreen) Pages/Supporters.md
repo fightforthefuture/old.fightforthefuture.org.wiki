@@ -1,6 +1,15 @@
-The supporters page isn’t much more than a collection of links. To add a new supporter, find its appropriate section and copy the formats below.
+Editing the major supporters page is easy! To change the page:
 
-## Foundations, Rebels, Fundraisers, Past Supporters
+1. Using the Github website, upload any avatar images you need to [this folder](https://github.com/fightforthefuture/fightforthefuture.github.io/tree/production/site/img/page/supporters/avatars). Avatar images should be square-cropped and not too large. Keep in mind that capitalization matters.
+
+2. Using the Github website (or your editor of choice) edit the [markdown file for the Major Supporters page](https://github.com/fightforthefuture/fightforthefuture.github.io/blob/production/site/_static_pages/supporters.md), adding or removing any supporters to any of the sections you want. Keep in mind that the formatting needs to be consistent with the other entries on the page.
+
+3. Wait a few minutes for your changes to deploy!
+
+
+## Formatting tips
+
+### Foundations, Rebels, Fundraisers, Past Supporters
 
 ```markdown
   * [![Proteus Fund](/img/page/supporters/avatars/proteus.png) Proteus Fund](http://www.proteusfund.org/)
@@ -15,7 +24,7 @@ The above may be a little confusing to someone new to markdown. To explain the f
 
 As such, `![Proteus Fund](/img/page/supporters/avatars/proteus.png)]` represents an image with alt text of “Proteus Fund”. It is followed by the text “Proteus Fund” and the link tag is closed.
 
-## Gamechangers, Pioneers, Heroes, Defenders, In-kind Donations
+### Gamechangers, Pioneers, Heroes, Defenders, In-kind Donations
 
 ```markdown
   ![Private Internet Access](/img/page/supporters/avatars/pia.jpg)
