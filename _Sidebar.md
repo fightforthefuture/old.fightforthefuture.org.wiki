@@ -3,7 +3,6 @@
 [[Home]]
 
 1. [[Static (evergreen) pages]]
-  - [[Editing the Major Supporters page]]
   - [[Home (index)]]
   - [[About Us]]
   - [[Contact]]
