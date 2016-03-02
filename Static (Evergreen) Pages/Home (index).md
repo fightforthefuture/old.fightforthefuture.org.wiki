@@ -1,33 +1,8 @@
-## Adding new projects
+The homepage has several moving parts, and you _may_ need to request the help of a programmer to make changes. The good news is that there are two pretty straightforward sets of changes open to anyone.
 
-Adding new content to the homepage can be done by editing the `site/_data/homepage.yml` file. To add a project, find `fftf:` or `fftfef:`, whichever is applicable. A new project should look like this does below:
+## Adding, removing, and changing projects
 
-```yaml
-  - id: faxbigbrother
-    fire: true
-    url: https://wwwfaxbigbrother.com/
-    image: 'homepage/images/projects/fax.png'
-    title: '#FaxBigBrother to stop CISA'
-    description: 'Congress is stuck in 1984, so we helped Internet users generate 6 million faxes to stop the worst spying bill yet.'
-```
-
-| Option      | Type   |                                                    |
-| :---------: | :----: | :------------------------------------------------- |
-| id          | string | should be one word, no spaces                      |
-| fire        | boolean| optional. true if it gets the little fire graphic. |
-| url         | string | link to project.                                   |
-| image       | string | path, without domain, to image                     |
-| title       | string |                                                    |
-| description | string | should be kept to one paragraph                    |
-
-## Adding to “Other Links”
-
-Under the `otherLinks:` section for Fight for the Future links, and `otherLinksc3:` for Center for Rights, links require the url, as well as the text of the link itself.
-
-```yml
-  - text: Defund the NSA
-    url: http://DefundTheNsa.com
-```
+Any additions or changes to the projects on either the home page or the projects page are described in detail at [[Projects]].
 
 ## Adding to featured press on homepage
 

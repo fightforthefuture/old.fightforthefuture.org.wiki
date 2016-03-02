@@ -1,0 +1,4 @@
+New job descriptions should be written in Markdown (using [kramdown syntax](http://kramdown.gettalong.org/syntax.html)). There are two steps to then add a job description to the jobs page.
+
+1. Insert the Markdown formatted job description—including title—at the bottom of the page. It should include a description of the position, desired skills, experience, compensation, and application instructions. Make sure to put thought into unintentionally gendered or unrealistic language that can turn off some potential applicants and shrink the available talent pool. (Using [joblint](http://joblint.org/) is a great way to check for that.)
+2. Add your job name to the list of links at the top of the page. It should be a link to the content itself: `* [Job title](#fragment)` (`fragment` refers to the slug-ified version of the title).
