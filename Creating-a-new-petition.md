@@ -6,8 +6,6 @@ Thanks to [Prose.io][10], we have the ability to keep our petitions here on figh
 
 [10]: https://prose.io/
 
-## Creating a petition
-
 ### Step 1: Creating the petition in Action Network
 
 To host a petition on fightforthefuture.org, you must first create it in Action Network.
