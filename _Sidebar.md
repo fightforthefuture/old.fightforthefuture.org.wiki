@@ -20,6 +20,5 @@
   - Custom tags
     * [["readmore" tag]]
     * [["snapshot" tag]]
-3. [[Petitions]]
+3. [Petitions](../Petitions)
   - [[Creating a new petition]]
-  - [[Changing a petition title]]
