@@ -1,6 +1,6 @@
 Projects live both on their own page (<https://fightforthefuture.org/projects/>) as well as the homepage.
 
-![Sample project](https://snaps.akibraun.com/57tr1.png)
+![Sample project](https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/sanmpe-project.png)  
 _an example of a project “tile”_
 
 ## Adding new projects

@@ -24,18 +24,13 @@ After committing, check back on your page within Prose to make certain there is 
 
 [00]: http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016
 [01]: http://jekyllrb.com/docs/frontmatter/
-[p0]: https://snaps.akibraun.com/prose-edit.png
-[p1]: https://snaps.akibraun.com/prose-preview.png
-[p2]: https://snaps.akibraun.com/prose-meta.png
-[p3]: https://snaps.akibraun.com/prose-unsaved.png
-[p4]: https://snaps.akibraun.com/prose-image.png
-[p5]: https://snaps.akibraun.com/prose-published.png
-
+[p0]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-edit.png
+[p1]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-preview.png
+[p2]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-meta.png
+[p3]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-unsaved.png
+[p4]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-image.png
+[p5]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-published.png
 [a1]: http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016
-[a2]: https://snaps.akibraun.com/i69nu.png
-[a3]: https://snaps.akibraun.com/3pcxi.png
-[a4]: https://snaps.akibraun.com/8fe3g.png
-[a5]: https://snaps.akibraun.com/inp1t.png
 [a6]: http://kramdown.gettalong.org/syntax.html
 
 ***
