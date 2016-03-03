@@ -21,5 +21,4 @@
     * [["readmore" tag]]
     * [["snapshot" tag]]
     * [["embed_video" tag]]
-3. [Petitions](Petitions)
   - [[Creating a new petition]]

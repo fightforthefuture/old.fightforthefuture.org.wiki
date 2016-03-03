@@ -1,4 +1,12 @@
-## Step 1: Creating the petition in Action Network
+Thanks to [Prose.io][00], we have the ability to keep our petitions here on fightforthefuture.org, instead of being limited to Action Network. While this does require a tiny bit more work, ultimately it’s worth it for several reasons:
+
+1. It gives us control over the url, which gives us a more professional, legitimate appearance.
+2. It gives us the ability to fully implement Vasjen’s designs without restriction.
+3. We own the data. This allows us to send signups to both Mothership *and* Action Network. From a more zoomed-out view, it means if we ever decide to move on from Action Network, we won’t lose all the contact information we obtained in the time we were with AN.
+
+## Creating a petition
+
+### Step 1: Creating the petition in Action Network
 
 To host a petition on fightforthefuture.org, you must first create it in Action Network.
 
@@ -20,11 +28,11 @@ You can find them on the “manage” page.
 
 ![][01]
 
-## Step 2: Creating the petition at fightforthefuture.org
+### Step 2: Creating the petition at fightforthefuture.org
 
 Now that your petition is ready to receive data in Action Network, it’s time to create the page that people will visit on fightforthefuture.org.
 
-### Choosing a layout
+#### Choosing a layout
 
 There are three new beautiful layouts to choose from, thanks to designs by [Vasjen Katro][02]. It’s a good idea to decide which you are going to use, so you have an idea of what the page you’re creating is going to look like.
 
@@ -32,13 +40,13 @@ There are three new beautiful layouts to choose from, thanks to designs by [Vasj
 - Snowden header [(preview)][04]
 - Obamas header [(preview)][05] _Use this layout if your petition description is particularly long_
 
-### Getting started on [Prose.io][06]
+#### Getting started on [Prose.io][06]
 
 To create a new page on fightforthefuture.org, visit `http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/YEAR`. For example, if it’s 2016, the url will be <http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016/>.
 
 You will be presented with a screen that looks like this: ![][07]. First thing’s first: choosing a url. Replaced the portion that’s highlighted in the screenshot above with the slug you wish to use.
 
-### Setting up the meta data
+#### Setting up the meta data
 
 This is where the bulk of the page’s customization comes in.
 
@@ -68,11 +76,11 @@ There are a lot of fields here, and most of them are mandatory. Generally they a
 - `default_donation_amount`: in the upper right corner of the screen, there’s a donate link. The default amount is $5. If you wish to change it, feel free.
 - `default_donation_frequency`: if you change this, be sure to test it—the sky is *not* the limit thanks to limitations of Stripe’s subscription model.
 
-### Adding content
+#### Adding content
 
 After closing the meta panel and returning to the edit view, it’s time to add your page content. Don’t forget you have `{% readmore %}{% endreadmore %}` and `{% snapshot %}` custom tags at your disposal.
 
-### Caveats and "gotcha"s
+#### Caveats and "gotcha"s
 
 - You must not alter the petition title once this is set up.  If it’s *absolutely* imperative…
     - Copy title and update in the meta panel of Prose for the petition in question
