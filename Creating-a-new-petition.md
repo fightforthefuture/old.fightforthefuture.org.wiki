@@ -78,7 +78,7 @@ There are a lot of fields here, and most of them are mandatory. Generally they a
 
 #### Adding content
 
-After closing the meta panel and returning to the edit view, it’s time to add your page content. Don’t forget you have `{% readmore %}{% endreadmore %}` and `{% snapshot %}` custom tags at your disposal.
+After closing the meta panel and returning to the edit view, it’s time to add your page content. Don’t forget you have [`{% readmore %}{% endreadmore %}`](../%22readmore%22-tag), [`{% embed_video %}`](../%22embed_video%22-tag) and [`{% snapshot %}`](../%22snapshot%22-tag) custom tags at your disposal.
 
 #### Caveats and "gotcha"s
 
