@@ -1,6 +1,6 @@
 ## Adding press coverage
 
-The press page is automatically generated from a list in `sites/_data/press.yml`. All the links are sorted by campaign first—i.e. Net Neutrality, SOPA, etc. Once you’ve found your campaign, you can create a new link by duplicating the sample below (or any sample in the document really) and replacing the `title:`, `date:`, `publication:`, and `link:` lines.
+The press page is automatically generated from a list in `_data/press.yml`. All the links are sorted by campaign first—i.e. Net Neutrality, SOPA, etc. Once you’ve found your campaign, you can create a new link by duplicating the sample below (or any sample in the document really) and replacing the `title:`, `date:`, `publication:`, and `link:` lines.
 
 ```yml
     - title: 'Not Everyone Thinks T-Mobile’s ‘Binge On’ Streaming Is a Good Idea'

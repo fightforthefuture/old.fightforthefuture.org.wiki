@@ -1,1 +1,1 @@
-Our Privacy Policy is written in straight markdown. Please make sure to make a note of the date if you’re making any functional change.
+Our Privacy Policy is written in straight markdown. Please make sure to update the "Last changed" date at the bottom of the page.

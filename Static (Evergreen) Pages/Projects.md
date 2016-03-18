@@ -1,11 +1,8 @@
-Projects live both on their own page (<https://fightforthefuture.org/projects/>) as well as the homepage.
-
-![Sample project](https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/sanmpe-project.png)  
-_an example of a project “tile”_
+Projects are displayed both on their own page (<https://fightforthefuture.org/projects/>) as well as the homepage.
 
 ## Adding new projects
 
-Adding new content to the homepage can be done by editing the `site/_data/homepage.yml` file. To add a project, find `fftf:` or `fftfef:`, whichever is applicable. A new project should look like this does below:
+Adding new content to the homepage can be done by editing the `_data/homepage.yml` file. To add a project, find `fftf:` or `fftfef:`, whichever is applicable. A new project should look like this does below:
 
 ```yaml
   - id: faxbigbrother

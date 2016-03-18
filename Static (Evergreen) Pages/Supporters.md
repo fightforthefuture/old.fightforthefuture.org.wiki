@@ -1,4 +1,4 @@
-Editing the major supporters page is easy! To change the page:
+Editing the major supporters page takes two and a half steps:
 
 1. Using the Github website, upload any avatar images you need to [this folder](https://github.com/fightforthefuture/fightforthefuture.github.io/tree/production/site/img/page/supporters/avatars). Avatar images should be square-cropped and not too large. Keep in mind that capitalization matters.
 
@@ -20,7 +20,7 @@ The above may be a little confusing to someone new to markdown. To explain the f
 - `  ` two spaces denote that this should be included in the section above
 - `* ` an asterisk represents a list item
 - `[` the left bracket communicates the beginning of a link
-- `![` a left bracket proceeded by an exclamation point (or “bang”) is the beginning of an image
+- `![` a left bracket preceded by an exclamation point (or “bang”) is the beginning of an image
 
 As such, `![Proteus Fund](/img/page/supporters/avatars/proteus.png)]` represents an image with alt text of “Proteus Fund”. It is followed by the text “Proteus Fund” and the link tag is closed.
 
