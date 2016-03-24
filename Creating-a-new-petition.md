@@ -42,6 +42,10 @@ There are three new beautiful layouts to choose from, thanks to designs by [Vasj
 
 #### Getting started on [Prose.io][06]
 
+**FIRST VISIT PROSE.IO AND CLICK AUTHORIZE ON GITHUB. DO THAT FIRST. EVERY TIME. OR YOU'LL LOOSE ALL YOUR WORK.**
+
+(sorry to yell, but I don't want you to lose your work.)
+
 To create a new page on fightforthefuture.org, visit `http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/YEAR`. For example, if it’s 2016, the url will be <http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016/>.
 
 You will be presented with a screen that looks like this: ![][07]. First thing’s first: choosing a url. Replaced the portion that’s highlighted in the screenshot above with the slug you wish to use.
