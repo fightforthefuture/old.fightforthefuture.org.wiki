@@ -42,7 +42,7 @@ There are three new beautiful layouts to choose from, thanks to designs by [Vasj
 
 #### Getting started on [Prose.io][06]
 
-**FIRST VISIT PROSE.IO AND CLICK AUTHORIZE ON GITHUB. DO THAT FIRST. EVERY TIME. OR YOU'LL LOOSE ALL YOUR WORK.**
+**FIRST VISIT PROSE.IO AND CLICK AUTHORIZE ON GITHUB. DO THAT FIRST. EVERY TIME. OR YOU'LL LOSE ALL YOUR WORK.**
 
 (sorry to yell, but I don't want you to lose your work.)
 
