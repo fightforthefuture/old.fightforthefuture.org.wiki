@@ -17,7 +17,7 @@ _You can find the “Create a petition” view by hovering or clicking on the �
 While creating your petition, make sure to take note of the following items:
 
 - Title of your petition
-- Any additional form fields you choose
+- Any additional form fields you choose—selected additional fields must be the same on both Action Network and our CMS. (default fields—both required—are email address and ZIP/postal code)
 
 Once your petition is published, make a note of these as well:
 
