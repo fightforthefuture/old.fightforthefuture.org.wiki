@@ -77,8 +77,6 @@ There are a lot of fields here, and most of them are mandatory. Generally they a
 - `social_description`: the description on social if different from search engines.
 - `share_image`: the image to be used by twitter and Facebook.
 - `share_image_dims`: Facebook recommends a minimum of 1200px x 630px. Giving them precise numbers decreases load time.
-- `default_donation_amount`: in the upper right corner of the screen, there’s a donate link. The default amount is $5. If you wish to change it, feel free.
-- `default_donation_frequency`: if you change this, be sure to test it—the sky is *not* the limit thanks to limitations of Stripe’s subscription model.
 
 #### Adding content
 
