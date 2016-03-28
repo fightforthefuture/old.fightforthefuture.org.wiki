@@ -6,5 +6,6 @@ Thanks to [Prose.io][00], we have the ability to keep our petitions here on figh
 
 
 - [[Creating a new petition]]
+- [[Petition template styles]]
 
 [00]: https://prose.io/
