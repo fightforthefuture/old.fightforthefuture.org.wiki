@@ -12,7 +12,7 @@
   - [[Projects]]
   - [[Supporters]]
   - [[404 page]]
-2. [[Create a new page ]]
+2. [[Create a new page]]
   - [[Layouts]]
   - [[Using Prose]]
   - [[Front Matter Options]]
