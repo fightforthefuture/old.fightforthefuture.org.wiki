@@ -34,17 +34,17 @@ Now that your petition is ready to receive data in Action Network, it’s time t
 
 #### Choosing a layout
 
-There are three new beautiful layouts to choose from, thanks to designs by [Vasjen Katro][02]. It’s a good idea to decide which you are going to use, so you have an idea of what the page you’re creating is going to look like.
-
-- White Two Column [(preview)][03]
-- Snowden header [(preview)][04]
-- Obamas header [(preview)][05] _Use this layout if your petition description is particularly long_
+There are three new beautiful layouts to choose from, thanks to designs by [Vasjen Katro][02]. It’s a good idea to decide which you are going to use, so you have an idea of what the page you’re creating is going to look like. You can read descriptions and see previews of each on the [[Petition template styles]] page.
 
 #### Getting started on [Prose.io][06]
+
+***
 
 **FIRST VISIT PROSE.IO AND CLICK AUTHORIZE ON GITHUB. DO THAT FIRST. EVERY TIME. OR YOU'LL LOSE ALL YOUR WORK.**
 
 (sorry to yell, but I don't want you to lose your work.)
+
+***
 
 To create a new page on fightforthefuture.org, visit `http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/YEAR`. For example, if it’s 2016, the url will be <http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016/>.
 
