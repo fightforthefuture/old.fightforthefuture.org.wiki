@@ -24,10 +24,10 @@ After committing, check back on your page within Prose to make certain there is 
 
 [00]: http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016
 [01]: http://jekyllrb.com/docs/frontmatter/
-[p0]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-edit.png
-[p1]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-preview.png
-[p2]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-meta.png
-[p3]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-unsaved.png
+[p0]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-edit.png
+[p1]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-preview.png
+[p2]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-meta.png
+[p3]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-unsaved.png
 [p4]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-image.png
 [p5]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-published.png
 [a1]: http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016
