@@ -28,8 +28,8 @@ After committing, check back on your page within Prose to make certain there is 
 [p1]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-preview.png
 [p2]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-meta.png
 [p3]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-unsaved.png
-[p4]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-image.png
-[p5]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/prose-published.png
+[p4]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-image.png
+[p5]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/prose-published.png
 [a1]: http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016
 [a6]: http://kramdown.gettalong.org/syntax.html
 
