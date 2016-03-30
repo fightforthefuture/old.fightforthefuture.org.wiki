@@ -96,6 +96,6 @@ After closing the meta panel and returning to the edit view, it’s time to add 
 [04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/snowden-header.png
 [05]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/obamas-header.png
 [06]: https://prose.io/fightforthefuture/fightforthefuture.github.io/
-[07]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/petition-prose-title.png
+[07]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-title.png
 [08]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-options.png
 [09]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-meta.png
