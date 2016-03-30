@@ -20,6 +20,6 @@ Super long headlines can still look great with this design. The header grows nic
 
 ![][04]
 
-[03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/white-two-column.png
-[04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/blue-one-column.png
-[05]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/blue-two-column.png
+[03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/white-two-column.png
+[04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/blue-one-column.png
+[05]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/blue-two-column.png
