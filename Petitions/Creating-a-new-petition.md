@@ -89,13 +89,13 @@ After closing the meta panel and returning to the edit view, it’s time to add 
     - _If_ the slug has changed, be sure to update in Prose meta.
 
 
-[00]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/create-a-petition.png
-[01]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/manage-petition.png
+[00]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/create-a-petition.png
+[01]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/manage-petition.png
 [02]: https://github.com/katro16/
-[03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/white-two-column.png
-[04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/snowden-header.png
-[05]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/obamas-header.png
+[03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/white-two-column.png
+[04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/snowden-header.png
+[05]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/obamas-header.png
 [06]: https://prose.io/fightforthefuture/fightforthefuture.github.io/
 [07]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/petition-prose-title.png
-[08]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/petition-prose-options.png
-[09]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/site/img/documentation/petition-prose-meta.png
+[08]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-options.png
+[09]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-meta.png
