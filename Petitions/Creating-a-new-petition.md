@@ -2,9 +2,13 @@ Thanks to [Prose.io][10], we have the ability to keep our petitions here on figh
 
 1. It gives us control over the url, which gives us a more professional, legitimate appearance.
 2. It gives us the ability to fully implement Vasjen’s designs without restriction.
-3. We own the data. This allows us to send signups to both Mothership *and* Action Network. From a more zoomed-out view, it means if we ever decide to move on from Action Network, we won’t lose all the contact information we obtained in the time we were with AN.
+3. We own the data. This allows us to send sign ups to both Mothership *and* Action Network. From a more zoomed-out view, it means if we ever decide to move on from Action Network, we won’t lose all the contact information we obtained in the time we were with AN.
 
 [10]: https://prose.io/
+
+### Step 0: Understanding Action Network/Prose.io Link
+
+In order to successfully create a petition campaign, there are two major steps. The first is to create a new petition in Action Network. These instructions will direct that certain fields be noted for future use. When you generate the page content around the petition in Prose, those fields will be used to link up the petition page to its source in Action Network.
 
 ### Step 1: Creating the petition in Action Network
 
@@ -12,21 +16,29 @@ To host a petition on fightforthefuture.org, you must first create it in Action 
 
 ![][00]
 
-_You can find the “Create a petition” view by hovering or clicking on the “Start Organizing” menu_
+_You can find this view by hovering or clicking on the “Start Organizing” menu and choosing “Create a petition”_
 
 While creating your petition, make sure to take note of the following items:
 
-- Title of your petition
-- Any additional form fields you choose—selected additional fields must be the same on both Action Network and our CMS. (default fields—both required—are email address and ZIP/postal code)
+- The exact title of your petition
+- Any additional form fields you choose, such as Name, Street Address, City, or Comments. (default fields are email address and ZIP/postal code)
 
-Once your petition is published, make a note of these as well:
+### Step 1.5: Managing your after-action steps.
 
-- Tags
-- Slug (usually the url-ified version of the title)
-
-You can find them on the “manage” page.
+Once your petition is published, you’ll want to check out the “manage” page. A link to it will be emailed to you, but in case you don’t have that on hand, the URL is https://actionnetwork.org/petitions/[YOUR-PETITION-SLUG]/manage.
 
 ![][01]
+_the “manage petition” view in Action Network_
+
+On the manage page, you can assign tags to action-takers. There will be a pre-populated list, which is identical to the list available in Prose. You’ll want to make a note of which tags you choose for Prose.
+
+On the “Sharing” tab of the Manage Petition page, at the very bottom, is a field to change the default direct link to the petition.
+
+![](https://snaps.akibraun.com/gptpu.png)
+_the bottom of the options on the “sharing” tab of the manage petition page_
+
+It is **vital** that you change this to your fightforthefuture.org URL so the auto-responding email directs signers back to the original page. It is **strongly recommended** that you edit each aspect of auto-response and sharing. That includes the response email, suggested tweet, and Facebook share content. (you’ll be needing the latter two a bit later so may as well update them here.)
+
 
 ### Step 2: Creating the petition at fightforthefuture.org
 
@@ -60,13 +72,13 @@ Use the icons on the right of the screen to navigate to the meta section.
 
 ![][09]
 
-There are a lot of fields here, and most of them are mandatory. Generally they are explained on the meta panel, but the amount of context can be limited. 
+There are a lot of fields here, and most of them are mandatory. Generally they are explained on the meta panel, but the amount of context can be limited.
 
 - `design`: this is where you specify the design you chose earlier.
 - `headline`: equivalent to the very large text on the design samples
-- `petition_title`: this is the Petition Title you copied from Action Network earlier
+- `action_network_title`: this is the Petition Title you copied from Action Network earlier
 - `petition_copy`: the text you wish to see inside the petition box. probably the text you would, theoretically at least, be sending to the petition target. can be formatted using Markdown.
-- `petition_slug`: The slug you copied earlier from Action Network
+- `action_network_petition_slug`: The slug you copied earlier from Action Network
 - `opt_in`: Do you want to give visitors the option to opt-out? Don’t check this box.
 - `additional_fields`: if, when creating the petition in Action Network. you chose to use additional form fields, add their names here.
 - `required_fields`: only pay attention here if any of your additional fields are required in order to submit the form.
@@ -84,13 +96,14 @@ After closing the meta panel and returning to the edit view, it’s time to add 
 
 #### Caveats and "gotcha"s
 
+- If your petition title is identical to a previous petition, it may cause us to lose data. Make sure petition titles are unique.
 - You must not alter the petition title once this is set up.  If it’s *absolutely* imperative…
     - Copy title and update in the meta panel of Prose for the petition in question
     - _If_ the slug has changed, be sure to update in Prose meta.
 
 
 [00]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/create-a-petition.png
-[01]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/manage-petition.png
+[01]: https://snaps.akibraun.com/6up2f.png
 [02]: https://github.com/katro16/
 [03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/white-two-column.png
 [04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/snowden-header.png
