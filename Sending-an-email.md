@@ -6,9 +6,9 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
 1. **Hover over the “Start Organizing” dropdown and click “Create Email.”**
 
-2. **Add subject lines, sender, and enter the body content!**
+2. **Add a subject line, sender, and enter the body content!**
 
-   If you want to test more subject lines, hit the green plus by more subject lines!
+   If you want to test multiple subject lines against each other, hit the green plus to add additional subject lines! Don't add too many, though — statistical significance is important.
    
    Note: There’s a strong preference for actually dropping in the HTML code, rather than using the WYSIWYG editor. If you don’t, it’ll be okay, but there’s more likely to be a weird display issue.
 
@@ -82,7 +82,7 @@ So you sent something. Want to see how it’s doing? How it did?
 
    Keep in mind, open rates are NOT the only thing to compare — you should be hoping for a statistically significant difference in clicks because you don’t just want the most opens, you want the right people (action takers) to be the ones who open it.
 
-   **Here’s where you can get a basic test about significance: http://www.mrss.com/toolshed/chi-squared-test-2/**
+   **Here’s where you can get a basic test about significance: [http://www.mrss.com/toolshed/chi-squared-test-2/](http://www.mrss.com/toolshed/chi-squared-test-2/)**
 
 
 3. You can get a lot more information by looking through the tabs on the manage tabs — they all have different information that may be useful. 
