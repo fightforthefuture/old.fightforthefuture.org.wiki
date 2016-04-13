@@ -14,7 +14,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    If this is a donate email, make sure you are using the correct links! This is the format: https://donate.fightforthefuture.org/page-1/?utm_source=ActionNetwork&utm_medium=email&utm_campaign=BroadCampaignName&tag=SpecificCampaignEmail 
 
-   Example: https://donate.fightforthefuture.org/page-1/?utm_source=ActionNetwork&utm_medium=email&utm_campaign=AppleVsFBI&tag=comey-step-down
+   If you want more details, [see this wiki page on building links!](https://github.com/fightforthefuture/fightforthefuture.github.io/wiki/Building-Links)
 
 3. **Hit “Save and Target Your Email”**
 4. **Targeting time! Here are the basics:**
