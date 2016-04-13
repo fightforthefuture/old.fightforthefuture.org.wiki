@@ -32,6 +32,8 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
       If, however, you selected both the actions “Save Security” and “Reform the DMCA,” you would get all the people who signed either or both of those petitions (which is a larger number than either page individually).
 
       If you would like to do something that doesn’t follow that guideline, you need to use a query — which lets you set up operators however you want.
+      
+      **More info on ActionNetwork targeting is available [here](http://help.actionnetwork.org/hc/en-us/articles/203846575-Targeting-your-email).**
 
 5. **If you’re running a test, select a “random limit.”**
 
