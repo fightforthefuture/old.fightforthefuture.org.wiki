@@ -4,9 +4,9 @@
 
 So you wrote an email in google docs, got some people’s eyes on it, and now you want to load it up into Action Network. Well, it’s ABC… It’s easy as 1 2 3... 4 5 6 7 8.
 
-1. Hover over the “Start Organizing” dropdown and click “Create Email.”
+1. **Hover over the “Start Organizing” dropdown and click “Create Email.”**
 
-2. Add subject lines, sender, and enter the body content!
+2. **Add subject lines, sender, and enter the body content!**
 
    If you want to test more subject lines, hit the green plus by more subject lines!
    
@@ -16,8 +16,8 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    Example: https://donate.fightforthefuture.org/page-1/?utm_source=ActionNetwork&utm_medium=email&utm_campaign=AppleVsFBI&tag=comey-step-down
 
-3. Hit “Save and Target Your Email”
-4. Targeting time! Here are the basics:
+3. **Hit “Save and Target Your Email”**
+4. **Targeting time! Here are the basics:**
 
    * We want to send to people who have engaged with us recently, because it makes it less likely that folks are spam traps.
 
@@ -33,21 +33,29 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
       If you would like to do something that doesn’t follow that guideline, you need to use a query — which lets you set up operators however you want.
 
-5. If you’re running a test, select a “random limit.” This is the total universe of people who will be tested to — if you’re running a subject line test with 3 subjects and want each subject to be sent to 20,000 people, this limit should be 60,000. It is the total universe being sent to, not the number each test gets.
+5. **If you’re running a test, select a “random limit.”**
+
+   This is the total universe of people who will be tested to — if you’re running a subject line test with 3 subjects and want each subject to be sent to 20,000 people, this limit should be 60,000. It is the total universe being sent to, not the number each test gets.
 
    If you’ve already run the tests you want, leave this blank and it will go to everyone within the universe.
 
 
-6. Hit “Save, Preview, and Send.” If you have already targeted your email and did not change any of the targeting, DO NOT HIT THIS BUTTON. Hit the little red hyperlink that says, “Preview & send, don’t recalculate.” If you hit The Save, Preview, and Send it will run the targeting again, but only after the last one finishes — which means if you set up complicated targeting you will be waiting for a while.
+6. **Hit “Save, Preview, and Send.”**
+
+   If you have already targeted your email and did not change any of the targeting, DO NOT HIT THIS BUTTON. Hit the little red hyperlink that says, “Preview & send, don’t recalculate.” If you hit The Save, Preview, and Send it will run the targeting again, but only after the last one finishes — which means if you set up complicated targeting you will be waiting for a while.
 
    On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit.
 
-7. Start checking everything. Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to Tiff or Holmes, and have one of them give the email a final proof. Once those things happen, 
+7. **DOUBLE CHECK EVERYTHING.**
+
+   Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to Tiff or Holmes, and have one of them give the email a final proof. Once those things happen, 
 
    Then check the targeting at the bottom, and make sure it looks right.
 
 
-8. Hit send. Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (example: Save Security first ask subject test to 6 mo actives).
+8. **Hit send.** 
+
+   Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (example: Save Security first ask subject test to 6 mo actives).
 
 **Pitfalls:**
 
@@ -66,7 +74,7 @@ So you sent something. Want to see how it’s doing? How it did?
 
    If you’re comparing multiple, you can hit stats and expand data for multiple.
 
-   IMPORTANT NOTE: Clicks and click percentages include people who unsubscribed. Make sure when you’re comparing numbers that you remove the unsubscribes before comparing.
+   **IMPORTANT NOTE:** Clicks and click percentages include people who unsubscribed. Make sure when you’re comparing numbers that you remove the unsubscribes before comparing.
 
 2. If you’re looking for more complex stats, or want to compare how subject lines did in a subject line test, click, “Manage.” Then, on the new page, hit “Subject Testing.” It’ll load out each one with the basic information.
 
