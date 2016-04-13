@@ -44,9 +44,9 @@ It is **vital** that you change this to your fightforthefuture.org URL so the au
 
 Now that your petition is ready to receive data in Action Network, it’s time to create the page that people will visit on fightforthefuture.org.
 
-#### Choosing a layout
+#### Choosing a template
 
-There are three new beautiful layouts to choose from, thanks to designs by [Vasjen Katro][02]. It’s a good idea to decide which you are going to use, so you have an idea of what the page you’re creating is going to look like. You can read descriptions and see previews of each on the [[Petition template styles]] page.
+There are three new beautiful templates to choose from, thanks to designs by [Vasjen Katro][02]. It’s a good idea to decide which you are going to use, so you have an idea of what the page you’re creating is going to look like. You can read descriptions and see previews of each on the [[Petition template styles]] page.
 
 #### Getting started on [Prose.io][06]
 
@@ -60,9 +60,9 @@ There are three new beautiful layouts to choose from, thanks to designs by [Vasj
 
 To create a new page on fightforthefuture.org, visit `http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/YEAR`. For example, if it’s 2016, the url will be <http://prose.io/#fightforthefuture/fightforthefuture.github.io/new/production/site/_petitions/2016/>.
 
-You will be presented with a screen that looks like this: ![][07]. First thing’s first: choosing a url. Replaced the portion that’s highlighted in the screenshot above with the slug you wish to use.
+You will be presented with a screen that looks like this: ![][07]. First thing’s first: choosing a url. **Replace the portion that’s highlighted in the screenshot above with the slug you wish to use**.
 
-#### Setting up the meta data
+#### Setting up the metadata
 
 This is where the bulk of the page’s customization comes in.
 
@@ -72,34 +72,45 @@ Use the icons on the right of the screen to navigate to the meta section.
 
 ![][09]
 
-There are a lot of fields here, and most of them are mandatory. Generally they are explained on the meta panel, but the amount of context can be limited.
+I know, I know. There are a lot of fields here. Generally they are explained on the meta panel, but the amount of context can be limited.
 
-- `design`: this is where you specify the design you chose earlier.
-- `headline`: equivalent to the very large text on the design samples
-- `action_network_title`: this is the Petition Title you copied from Action Network earlier
-- `petition_copy`: the text you wish to see inside the petition box. probably the text you would, theoretically at least, be sending to the petition target. can be formatted using Markdown.
-- `action_network_petition_slug`: The slug you copied earlier from Action Network
-- `opt_in`: Do you want to give visitors the option to opt-out? Don’t check this box.
-- `additional_fields`: if, when creating the petition in Action Network. you chose to use additional form fields, add their names here.
-- `required_fields`: only pay attention here if any of your additional fields are required in order to submit the form.
-- `target_country`: the default value of this _should_ be `US`. Sometimes Prose acts funny about that though. Make sure this is set to the country relevant to this petition.
-- `search_description`: description of the page that will show up on a search engine beneath the title.
-- `tweet`: if someone chooses to tweet this page, What’s the tweet text? Note: our username and a link to this page will automatically be appending, leaving you with 116 characters.
-- `social_title`: if the title of this page in previews on Facebook and twitter should be different from the title at the top of the window & search engines.
-- `social_description`: the description on social if different from search engines.
-- `share_image`: the image to be used by twitter and Facebook.
-- `share_image_dims`: Facebook recommends a minimum of 1200px x 630px. Giving them precise numbers decreases load time.
+- `Template`: this is where you specify the design you chose earlier.
+- `Petition title`: This is the title you copied from Action Network earlier. It will render as the headline of the petition form box, except in the “Blue one column” template, in which it does not render at all. ([sample screenshot](https://snaps.akibraun.com/w9u6p.png))
+- `Action Network slug`: The slug you copied earlier from Action Network after you published your petition.
+- `Action Network tags`: Choose from the list each tag which will be assigned to everyone who signs the petition.
+- `Page headline`: Equivalent to the **very** large text on the design samples. This is the main headline across the hero section of the page. ([sample screenshot](https://snaps.akibraun.com/w9u6p.png))
+- `Petition copy`: The text you wish to see inside the petition box. Probably the text you would, theoretically at least, be sending to the petition target. Expects text formatted using Markdown. (or unformatted text) ([sample screenshot](https://snaps.akibraun.com/w9u6p.png))
+- `Opt-in required`: Not recommended. Eliminates the option for visitors to opt out of emails.
+- `Additional form fields`: Select from the list any form fields you desire to be present beyond email address & ZIP/postal code.
+- `Required fields`: If you chose any of the additional form fields, and want them to be required, select them here.
+- `Default country`: Usually US. Make sure this is set to the country relevant to this petition.
+- `Search engine description`: A description of the page that will show up on a search engine beneath the title.
+- `Tweet text`: If someone wishes to tweet this page, what do you want the Twitter pop-up (sample tweet) to say? The tweet text will automatically include the url to the shared page, which leaves you with 116 characters. This does not automatically include an image, but it **does** generate a Twitter card using the same image you’re using for Facebook.
+- `Social media title`: Title used on Facebook shares and in the Twitter card.
+- `Social media description`: the description on social if different from search engines.
+- `Share image`: the path to the image to be used by twitter and Facebook. Upload via [github](https://github.com/fightforthefuture/fightforthefuture.github.io/upload/production/img) or using the image upload button on the Prose interface.
+- `Share image dimensions`: Facebook recommends a minimum size of 1200px x 630px. Giving them precise numbers decreases load time.   Should be entered as `1200 x 630`, with one space between the `x` and each number.
 
 #### Adding content
 
 After closing the meta panel and returning to the edit view, it’s time to add your page content. Don’t forget you have [`{% readmore %}{% endreadmore %}`](../%22readmore%22-tag), [`{% embed_video %}`](../%22embed_video%22-tag) and [`{% snapshot %}`](../%22snapshot%22-tag) custom tags at your disposal.
 
+#### Demo pages
+
+If you’re the type to learn by example, you can see a demo page of each template type.
+
+- Blue one column [[prose](http://prose.io/#fightforthefuture/fightforthefuture.github.io/edit/production/site/_petitions/demo/blue-one-column.md)] | [[compiled](https://www.fightforthefuture.org/demo/blue-one-column)]
+- Blue two column [[prose](http://prose.io/#fightforthefuture/fightforthefuture.github.io/edit/production/site/_petitions/demo/blue-two-column.md)] | [[compiled](https://www.fightforthefuture.org/demo/blue-two-column)]
+- White two column [[prose](http://prose.io/#fightforthefuture/fightforthefuture.github.io/edit/production/site/_petitions/demo/white-two-column.md)] | [[compiled](https://www.fightforthefuture.org/demo/white-two-column)]
+
+
 #### Caveats and "gotcha"s
 
-- If your petition title is identical to a previous petition, it may cause us to lose data. Make sure petition titles are unique.
+- Just as in the previous CMS, petition titles must be unique. If it’s not unique, you will not get a warning—we’ll just lose data.
 - You must not alter the petition title once this is set up.  If it’s *absolutely* imperative…
     - Copy title and update in the meta panel of Prose for the petition in question
     - _If_ the slug has changed, be sure to update in Prose meta.
+- It takes about 2½ minutes for changes to be live after they are saved. You can watch your changes build and deploy at <https://travis-ci.org/fightforthefuture/fightforthefuture.github.io/>.
 
 
 [00]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/create-a-petition.png
@@ -111,4 +122,4 @@ After closing the meta panel and returning to the edit view, it’s time to add 
 [06]: https://prose.io/fightforthefuture/fightforthefuture.github.io/
 [07]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-title.png
 [08]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-options.png
-[09]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/petition-prose-meta.png
+[09]: https://snaps.akibraun.com/prose-meta.png
