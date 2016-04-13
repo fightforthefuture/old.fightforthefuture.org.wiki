@@ -19,21 +19,19 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 3. Hit “Save and Target Your Email”
 4. Targeting time! Here are the basics:
 
-   a. We want to send to people who have engaged with us recently, because it makes it less likely that folks are spam traps.
+   * We want to send to people who have engaged with us recently, because it makes it less likely that folks are spam traps.
 
-   b. We want to email recent sign ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
+   * We want to email recent sign ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
 
-   c. When in doubt, use the query “Email universe - 6 month actives.” 
+   * When in doubt, use the query “Email universe - 6 month actives.” 
 
-   d. Action Network sets up targeting on two big sides — include and exclude. On the "Include" side, between fields operate like an AND operator, and within a field operates like an OR operator. On "Exclude," however, each field operates like it has an OR operator between them.
+   * Action Network sets up targeting on two big sides — include and exclude. On the "Include" side, between fields operate like an AND operator, and within a field operates like an OR operator. On "Exclude," however, each field operates like it has an OR operator between them.
 
-   For example, if you select the action page “Save Security” and then mark only people who have subscribed in the last 10 days, you will only get people who have Subscribed in the last 10 days who also signed the Save Security petition (which is a smaller number than just signed the save security petition).
+      For example, if you select the action page “Save Security” and then mark only people who have subscribed in the last 10 days, you will only get people who have Subscribed in the last 10 days who also signed the Save Security petition (which is a smaller number than just signed the save security petition).
 
-   If, however, you selected both the actions “Save Security” and “Reform the DMCA,” you would get all the people who signed either or both of those petitions (which is a larger number than either page individually).
+      If, however, you selected both the actions “Save Security” and “Reform the DMCA,” you would get all the people who signed either or both of those petitions (which is a larger number than either page individually).
 
-   If you would like to do something that doesn’t follow that guideline, you need to use a query — which lets you set up operators however you want. The query you should always select (Email Universe — 6 month actives) is written as “Everyone who has opened an email in 6 months OR has taken an action in the last 45 days.” No matter what else you select, you should almost always include this query unless deliberately emailing people who have been inactive.
-
-   Times you might not include the 6 mo. active query: a really great email you want to use to try and re-engage people who haven’t been active recently, an email to give 1 year inactives one last chance, etc.
+      If you would like to do something that doesn’t follow that guideline, you need to use a query — which lets you set up operators however you want.
 
 5. If you’re running a test, select a “random limit.” This is the total universe of people who will be tested to — if you’re running a subject line test with 3 subjects and want each subject to be sent to 20,000 people, this limit should be 60,000. It is the total universe being sent to, not the number each test gets.
 
