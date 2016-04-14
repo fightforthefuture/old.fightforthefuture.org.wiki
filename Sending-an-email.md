@@ -7,7 +7,6 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 1. **Hover over the “Start Organizing” dropdown and click “Create Email.”**
 
    ![](http://fightforthefuture.github.io/img/documentation/click-create-email.png)
-   ![](http://fightforthefuture.github.io/img/documentation/sample-project.png)
 
 2. **Add a subject line, sender, and enter the body content!**
 
