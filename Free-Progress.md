@@ -1,6 +1,6 @@
 #Using Free Progress#
 
-Free Progress lets us run A/B tests on which Facebook and Twitter shares. It's awesome. And easy to use. Even if the interface is in fact incredibly ugly.
+Free Progress lets us run A/B tests on which Facebook and Twitter shares. It's awesome. And easy to use. Even if the interface is in fact incredibly ugly. It lives at http://www.fftf.io/admin/
 
 1. **Click the site you want to edit shares for.**
 2. **Click the site you want to edit shares for.** 
