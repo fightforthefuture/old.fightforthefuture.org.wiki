@@ -78,7 +78,7 @@ If you use the WYSIWYG editor, you’ll lose almost all your formatting when you
 * The random limit is the total email universe — if you have 3 subjects and a random limit of 60,000 is set, each email will be sent to 20,000.
 * If you go to the targeting page and save your targeting a second time, it will run the targeting again even if you didn’t change anything. Sometimes it takes a long time. That means if you don’t know your targeting, don’t skip this and don’t load something random — use the nav on the bottom to send yourself proofs and wait. Similarly, if you already entered targeting, don’t hit save and preview — use the red hyperlink text to go to the preview without re-saving the targeting.
 * You cannot do body testing in Action Network — what you have to do is set up two different emails and make sure the emails exclude each other in the targeting, and send them at about the same time.
-* If the reply-to field is blank, fill in team@fightforthefuture.org.
+* If the reply-to field is blank, fill in team@fightforthefuture.org. That said, it's likely if it's blank you have not set your default page to FFTF, which you should (your profile page has that option).
 
 #Looking at the stats from an email! How’s it doing?#
 
