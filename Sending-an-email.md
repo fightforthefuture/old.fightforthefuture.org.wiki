@@ -20,6 +20,8 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    If you want more details, [see this wiki page on building links!](https://github.com/fightforthefuture/fightforthefuture.github.io/wiki/Building-Links)
 
+   If you want your link to look like a button, [see this wiki page on buttons in emails!](https://github.com/fightforthefuture/fightforthefuture.github.io/wiki/Buttons)
+
 3. **Hit “Save and Target Your Email”**
 4. **Targeting time! Here are the basics:**
 
