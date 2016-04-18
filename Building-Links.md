@@ -25,7 +25,9 @@
       * Set an amount for a monthly donation (which links to page 2): amount=5&frequency=month
       * Set an amount for an annual donation (which links to page 2): amount=5&frequency=year
       
-   Remember, after the basic link to donate, ? sets off that you are adding something important to the string. Then between each piece of information, use an &. An email that links directly to page 2 with a $25 annual donation would look like this: [http://donate.fightforthefuture.org/?amount=25&frequency=year/](http://donate.fightforthefuture.org/?amount=25&frequency=year/).
+   Remember, after the basic link to donate, ? sets off that you are adding something important to the string. Then between each piece of information, use an &. An email that links directly to page 2 with a $25 annual donation would look like this: [http://donate.fightforthefuture.org/?amount=25&frequency=year/](http://donate.fightforthefuture.org/?amount=25&frequency=year/). With link tracking, though, the full link should be: ```http://donate.fightforthefuture.org/?amount=25&frequency=year&utm_source=ActionNetwork&utm_medium=email&utm_campaign=BroadTag&tag=SpecificTag```
+
+   **You should include link tracking from part 1 in donate emails.**
 
 3. **A Nifty Link Builder**
 
