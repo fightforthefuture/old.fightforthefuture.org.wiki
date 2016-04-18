@@ -18,8 +18,4 @@
    
    ```<a style="display: block; margin: 25px auto; background: rgb(25, 120, 200) none repeat scroll 0% 0%; border: 1px solid rgb(25, 111, 184); font-size: 22px; padding: 15px; color: white; text-decoration: none; text-align: center; border-radius: 5px; max-width: 250px;" href="https://donate.fightforthefuture.org">Chip in $5</a>```
    
-   Which creates this:
-   
-   <a style="display: block; margin: 25px auto; background: rgb(25, 120, 200) none repeat scroll 0% 0%; border: 1px solid rgb(25, 111, 184); font-size: 22px; padding: 15px; color: white; text-decoration: none; text-align: center; border-radius: 5px; max-width: 250px;" href="https://donate.fightforthefuture.org">Chip in $5</a>
-
 4. **Send yourself a proof to make sure it worked.**
