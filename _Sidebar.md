@@ -24,6 +24,7 @@
 3. [[Petitions]]
   - [[Creating a new petition]]
   - [[Petition template styles]]
+  - [[Editing your petition]]
   - [[Free Progress]]
 4. [[Sending An Email]]
   - [[Building Links]]
