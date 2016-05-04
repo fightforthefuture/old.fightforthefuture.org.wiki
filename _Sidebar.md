@@ -21,7 +21,7 @@
     * [["readmore" tag]]
     * [["snapshot" tag]]
     * [["embed_video" tag]]
-3. [[Petitions]]
+3. [[Petitions CMS|Petitions]]
   - [[Creating a new petition]]
   - [[Petition template styles]]
   - [[Editing a petition]]
