@@ -29,8 +29,6 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    * We want to email recent sign ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
 
-   * When in doubt, use the query “Email universe - 6 month actives.” 
-
    * Action Network sets up targeting on two big sides — include and exclude. On the "Include" side, between fields operate like an AND operator, and within a field operates like an OR operator. On "Exclude," however, each field operates like it has an OR operator between them.
 
       For example, if you select the action page “Save Security” and then mark only people who have subscribed in the last 10 days, you will only get people who have Subscribed in the last 10 days who also signed the Save Security petition (which is a smaller number than just signed the save security petition).
@@ -79,6 +77,43 @@ If you use the WYSIWYG editor, you’ll lose almost all your formatting when you
 * If you go to the targeting page and save your targeting a second time, it will run the targeting again even if you didn’t change anything. Sometimes it takes a long time. That means if you don’t know your targeting, don’t skip this and don’t load something random — use the nav on the bottom to send yourself proofs and wait. Similarly, if you already entered targeting, don’t hit save and preview — use the red hyperlink text to go to the preview without re-saving the targeting.
 * You cannot do body testing in Action Network — what you have to do is set up two different emails and make sure the emails exclude each other in the targeting, and send them at about the same time.
 * If the reply-to field is blank, fill in team@fightforthefuture.org. That said, it's likely if it's blank you have not set your default page to FFTF, which you should (your profile page has that option).
+
+#Email sending schedule and targeting specifics#
+
+Active = Opened in last 180 days
+Recent = subscribed in last 30 days
+Outer tier = Opened in last 270 days
+Last tier = rest of list
+
+1. Test to 20k chunks of active minus recent subscribed. If meet threshold, go to step 2.
+
+   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, Random limit: 20k
+
+2.  Do subject test to 20k chunks of active minus recent. If meet threshold, go to step 3. 
+
+   Targeting: same,  Exclude - Emails: choose specific previous test email, Random limit: 20k per subject
+
+3.  Send best subject and content to rest of active minus recent, go to step 4. 
+
+   Targeting: same,  Exclude - Emails: choose specific previous test emails, Random limit: 20k
+
+4.  Send to 20k chunk of recent with a topper on introducing new issue area for any particularly large chunk of new subscribers in a different issue area. If meet threshold, go to step 5. 
+
+   Targeting: Include - Subscription date 30 days or less, Exclude: choose specific previous test emails, Random limit: 20k
+
+5.  Send to rest of recent. 
+
+   Targeting: Include - Subscription date 30 days or less, Exclude: choose specific previous test emails
+
+6.  Send 20k chunk to outer tier (opens in last 9 months) with topper for issue area if there are clear issue area chunks. If meet threshold, send to rest of outer tier in 40k chunks/day on days we're not sending to active list (this is our rooting out spam trap plan). If meet threshold, go to step g. 
+
+   Targeting: Haven’t looked at best way to do opened in last 9 months yet
+
+7.  Test to rest of list in 20k chunk/day with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list in 40k chunk/day.  
+
+   Targeting: Include - Tags: issue and donor issue, Exclude: choose specific previous test emails, Random limit: 20k
+
+Success in touching all of the list!
 
 #Looking at the stats from an email! How’s it doing?#
 
