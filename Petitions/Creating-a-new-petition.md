@@ -12,10 +12,7 @@ To host a petition on fightforthefuture.org, you must first create it in Action 
 
 _You can find this view by hovering or clicking on the “Start Organizing” menu and choosing “Create a petition”_
 
-While creating your petition, make sure to take note of the following items:
-
-- The **exact** title of your petition
-- Any additional form fields you choose, such as Street Address, City, or Comments. Default fields are name (optional), email address, and ZIP/postal code.
+While creating your petition, you will have the option to add street address, city, and comments. Make sure to note if you choose any additional fields. Name, email address, and ZIP/postal code will be included by default.
 
 ## Step 1.5: Managing your after-action steps.
 
@@ -80,8 +77,7 @@ This is where the bulk of the page’s customization comes in. Use the icons on 
 There are a lot of fields here for maxiumum customization. Generally they are explained on the meta panel, but the amount of context can be limited.
 
 - `Template`: this is where you specify the design you chose earlier.
-- `Action Network Petition Title`: This field does not render, but rather is used to link the data together.
-- `Action Network Slug`: The slug you copied earlier from Action Network after you published your petition.
+- `Action Network url`: The url to your petition on Action Network. Should not end in a `/` or `/manage`
 - `Action Network Tags`: Choose from the list each tag which will be assigned to everyone who signs the petition.
 - `Window/search title`: The title that appears in search engine results as well as the window or tab bar.
 - `Page headline`: Equivalent to the **very** large text on the design samples. This is the main headline across the hero section of the page. ([sample screenshot][12])
@@ -121,12 +117,11 @@ If you’re the type to learn by example, you can see a demo page of each templa
 
 ## Checklist
 
-- [ ] Choose a URL slug
+- [ ] Choose a URL slug to be used on fightforthefuture.org
 - [ ] Create Action Network petition
-- [ ] Copy Action Network Petition title
-- [ ] Copy Action Network Petition slug
 - [ ] Add tags in Action Network
 - [ ] Update direct URL in #sharing tab in Action Network
+- [ ] Copy Action Network url
 - Optional:
   - [ ] Update autoresponder in Action Network (strongly recommended)
   - [ ] Update facebook share in Action Network
@@ -144,7 +139,7 @@ If you’re the type to learn by example, you can see a demo page of each templa
 
 
 [00]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/create-a-petition.png
-[01]: https://snaps.akibraun.com/6up2f.png
+[01]: https://snaps.akibraun.com/vjco6.png
 [02]: https://github.com/katro16/
 [03]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/white-two-column.png
 [04]: https://raw.githubusercontent.com/fightforthefuture/fightforthefuture.github.io/production/img/documentation/snowden-header.png
@@ -152,9 +147,9 @@ If you’re the type to learn by example, you can see a demo page of each templa
 [06]: https://prose.io/fightforthefuture/fightforthefuture.github.io/
 [07]: https://snaps.akibraun.com/c9jg3.png
 [08]: https://snaps.akibraun.com/mv8cp.png
-[09]: https://snaps.akibraun.com/Image_7Sa20omUyI.png
+[09]: https://snaps.akibraun.com/20160511212248.png
 [10]: #Getting-started-on-Prose-io
-[11]: https://snaps.akibraun.com/gptpu.png
+[11]: https://snaps.akibraun.com/amio4.png
 [12]: https://snaps.akibraun.com/20160510192533.png
 [13]: https://github.com/fightforthefuture/fightforthefuture.github.io/upload/production/img
 [14]: http://imageoptim.com/
