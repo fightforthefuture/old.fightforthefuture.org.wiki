@@ -147,7 +147,7 @@ If you’re the type to learn by example, you can see a demo page of each templa
 [06]: https://prose.io/fightforthefuture/fightforthefuture.github.io/
 [07]: https://snaps.akibraun.com/c9jg3.png
 [08]: https://snaps.akibraun.com/mv8cp.png
-[09]: https://snaps.akibraun.com/20160511212248.png
+[09]: https://snaps.akibraun.com/20160512152925.png
 [10]: #Getting-started-on-Prose-io
 [11]: https://snaps.akibraun.com/amio4.png
 [12]: https://snaps.akibraun.com/20160510192533.png
