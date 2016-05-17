@@ -46,9 +46,10 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
    If you’ve already run the tests you want, leave this blank and it will go to everyone within the universe.
 
 
-6. **Include full seed list in each chunk of send.**
+6. **Include full seed list with each send.**
 
-When you limit targeting on an email to a number you have to set up a separate email for just seed list (otherwise limiting won't send to full seed list). If no limit, you can just include full seed list as a tag.
+You have to duplicate the email and set target to just the seed list (otherwise any kind of limiting of targets won't send to full seed list) and send this email right after sending your normal email. This lets us see inbox placement in return path. i know this sucks. 
+
 
 7. **Hit “Save, Preview, and Send.”**
 
