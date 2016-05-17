@@ -46,7 +46,11 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
    If you’ve already run the tests you want, leave this blank and it will go to everyone within the universe.
 
 
-6. **Hit “Save, Preview, and Send.”**
+6. **Include full seed list in each chunk of send.**
+
+When you limit targeting on an email to a number you have to set up a separate email for just seed list (otherwise limiting won't send to full seed list). If no limit, you can just include full seed list as a tag.
+
+7. **Hit “Save, Preview, and Send.”**
 
    If you have already targeted your email and did not change any of the targeting, DO NOT HIT THIS BUTTON. Hit the little red hyperlink that says, “Preview & send, don’t recalculate.” If you hit The Save, Preview, and Send it will run the targeting again, but only after the last one finishes — which means if you set up complicated targeting you will be waiting for a while.
    
@@ -54,7 +58,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit.
 
-7. **DOUBLE CHECK EVERYTHING.**
+8. **DOUBLE CHECK EVERYTHING.**
 
    Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to Tiff or Holmes, and have one of them give the email a final proof. Once those things happen, 
 
@@ -62,7 +66,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
    
    ![](http://fightforthefuture.github.io/img/documentation/final-targeting-page.png)
 
-8. **Hit send.** 
+9. **Hit send.** 
 
    Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (example: Save Security first ask subject test to 6 mo actives).
    
