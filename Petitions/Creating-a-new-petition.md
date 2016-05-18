@@ -96,6 +96,7 @@ There are a lot of fields here for maxiumum customization. Generally they are ex
 - `Share image`: The path to the image to be used by twitter and Facebook. Upload via [github][13] or using the image upload button on the Prose interface. Make sure to compress the image first, using either 
 - `Share image dimensions`: Facebook recommends a minimum size of 1200px x 630px. Giving them precise numbers for width and height decreases load time, which Facebook probably weighs. Should be entered as `1200 x 630`, with one space between the `x` and each number.
 - `Send delayed autoresponder`: If checked, anyone who signed the petition will be sent a reminder to share in three days.
+- `Delayed share autoresponder hours until send`: The number of hours to wait until sending the delayed auto responder. It's useful to set this to zero for testing--that will give you an auto responder email within 5 minutes.
 - `Delayed share autoresponder subject`: The subject line for the delayed autoresponder. It automatically replaces `{PETITION_TITLE}` with the `Page headline` field above.
 - `Delayed share autoresponder text`: Text of the delayed autoresponder email. Also automatically replaces `{PETITION_TITLE}`
 
