@@ -92,7 +92,7 @@ Last tier = rest of list
 
 1. Test to 20k chunks of active minus recent subscribed. If meet threshold, go to step 2.
 
-   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, Random limit: 20k
+   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag, "seed list" tag; Random limit: 20k
 
 2.  Do subject test to 20k chunks of active minus recent. If meet threshold, go to step 3. 
 
