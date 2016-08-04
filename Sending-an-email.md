@@ -13,7 +13,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    If you want to test multiple subject lines against each other, hit the green plus to add additional subject lines! Don't add too many, though — statistical significance is important.
    
-   ![](http://s3.fightforthefuture.github.io/img/documentation/add-more-subjects.png)
+   ![](https://s3.fightforthefuture.org/img/documentation/add-more-subjects.png)
    
    Note: There’s a strong preference for actually dropping in the HTML code, rather than using the WYSIWYG editor. If you don’t, it’ll be okay, but there’s more likely to be a weird display issue.
 
@@ -64,7 +64,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    If you have already targeted your email and did not change any of the targeting, DO NOT HIT THIS BUTTON. Hit the little red hyperlink that says, “Preview & send, don’t recalculate.” If you hit The Save, Preview, and Send it will run the targeting again, but only after the last one finishes — which means if you set up complicated targeting you will be waiting for a while.
    
-   ![](http://s3.fightforthefuture.github.io/img/documentation/targeting-navigation.png)
+   ![](https://s3.fightforthefuture.org/img/documentation/targeting-navigation.png)
 
    On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit. It works to do the targeting and then hit the "write" link at the top to make further edits. When you do this, you need to click back through targeting, but you don't need to re-calculate.  
 
@@ -75,7 +75,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    Check the targeting at the bottom, and make sure it looks right.
    
-   ![](http://s3.fightforthefuture.github.io/img/documentation/final-targeting-page.png)
+   ![](https://s3.fightforthefuture.org/img/documentation/final-targeting-page.png)
 
 
 9. **Hit send.** 
@@ -84,7 +84,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    Hit send! Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (format: Issue area / specific hook / phase of rollout / target / how many i.e. TPP / NYT Lame Duck / initial test / 20K).
    
-   ![](http://s3.fightforthefuture.github.io/img/documentation/manage-email-page.png)
+   ![](https://s3.fightforthefuture.org/img/documentation/manage-email-page.png)
 
 **Pitfalls:**
 
@@ -132,13 +132,13 @@ So you ran a test, have a winner that’s statistically significant, and want to
 1. Go to the subject line test on the email (manage group → emails & reports → “manage” the email → Subject line testing tab — more detailed steps are above in the stats bit)
 2. Find the winning subject line, and hit duplicate and exclude!
 3. Check targeting — the baseline is that you want to exclude everyone who already got the email. So in the exclude column, go to "email" and select the subject line test. All the subject lines were rolled into one email, so you only have to select one email.
-4. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorixed to send.
+4. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorized to send.
 
 **DUPLICATING A WHOLE EMAIL**
 
 1. Go to “Emails & Reports” and hit “duplicate!”
 2. Adjust targeting — depending on who you're sending the kicker to, this will vary. Usually, though, we go to "email openers" and exclude people who opened the original email. Sometimes, we're kicking to everyone who didn't sign a particular petition, in which case you go to "actions" and select the petition.
-3. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorixed to send.
+3. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorized to send.
 
 **Pitfalls.**
 
