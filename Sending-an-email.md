@@ -23,12 +23,16 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
    If you want your link to look like a button, [see this wiki page on buttons in emails!](https://github.com/fightforthefuture/fightforthefuture.github.io/wiki/Buttons)
 
 3. **Hit “Save and Target Your Email”**
-4. **Targeting time! Here are the basics:**
-*Read this to understand basics. More on the order in which to test and send below*
 
-   * We want to send to people who have engaged with us recently, because it makes it less likely that folks are spam traps.
+4. **Targeting time! Here are the basics:**
+
+*Read this to understand basics of how to target within Action Network. For more details on how to target and the order in which to test and rollout SEE below.*
+
+   * We want to send to people who have engaged with us recently, because it improves our deliverability.
 
    * We want to email recent sign ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
+
+   * We want to use our best content to re-engage the less active part of our list.  
 
    * Action Network sets up targeting on two big sides — include and exclude. On the "Include" side, between fields operate like an AND operator, and within a field operates like an OR operator. On "Exclude," however, each field operates like it has an OR operator between them.
 
@@ -42,7 +46,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
 5. **If you’re running a test, select a “random limit.”**
 
-   This is the total universe of people who will be tested to — if you’re running a subject line test with 3 subjects and want each subject to be sent to 20,000 people, this limit should be 60,000. It is the total universe being sent to, not the number each test gets.
+   This is the total universe of people who will be tested to — if you’re running a subject line test with 3 subjects and want each subject to be sent to 10,000 people, this limit should be 30,000. It is the total universe being sent to, not the number each test gets.
 
    If you’ve already run the tests you want, leave this blank and it will go to everyone within the universe.
 
@@ -58,19 +62,21 @@ You have to duplicate the email and set target to just the seed list (otherwise 
    
    ![](http://fightforthefuture.github.io/img/documentation/targeting-navigation.png)
 
-   On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit.
+   On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit. It works to do the targeting and then hit the "write" link at the top to make further edits. When you do this, you need to click back through targeting, but you don't need to re-calculate.  
 
 8. **DOUBLE CHECK EVERYTHING.**
 
-   Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to Tiff or Holmes, and have one of them give the email a final proof. Once those things happen, 
+   Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to another member of the team, and have one of them give the email a final proof. Once those things happen, 
 
-   Then check the targeting at the bottom, and make sure it looks right.
+   Check the targeting at the bottom, and make sure it looks right.
    
    ![](http://fightforthefuture.github.io/img/documentation/final-targeting-page.png)
 
 9. **Hit send.** 
 
-   Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (example: Save Security first ask subject test to 6 mo actives).
+*Unless you're authorized to do final sends, ping Sarah (or Holmes/Tiff) to double check and send.*
+
+   Hit send! Then hit the button again and confirm the send! Now that you’re on the manage page, you should rename your email so that you can easily tell which email is which. Name it with what the email is about, include if it was a subject test, and the targeting (format: Issue area / specific hook / phase of rollout / target / how many i.e. TPP / NYT Lame Duck / initial test / 20K).
    
    ![](http://fightforthefuture.github.io/img/documentation/manage-email-page.png)
 
@@ -79,33 +85,45 @@ You have to duplicate the email and set target to just the seed list (otherwise 
 * PROOF YOUR EMAIL. Read it carefully and read it on multiple devices. Try skimming it, too, and see how that feels. Check your links.
 * DON’T HIT THE BACK BUTTON. If you need to go to a previous page on the email building, like from targeting back to writing, use the breadcrumb navigation! 
 If you use the WYSIWYG editor, you’ll lose almost all your formatting when you paste it in from a google doc — but the links will stay. Make sure you get the formatting in.
-* The random limit is the total email universe — if you have 3 subjects and a random limit of 60,000 is set, each email will be sent to 20,000.
+* The random limit is the total email universe — if you have 3 subjects and a random limit of 30,000 is set, each email will be sent to 10,000.
 * If you go to the targeting page and save your targeting a second time, it will run the targeting again even if you didn’t change anything. Sometimes it takes a long time. That means if you don’t know your targeting, don’t skip this and don’t load something random — use the nav on the bottom to send yourself proofs and wait. Similarly, if you already entered targeting, don’t hit save and preview — use the red hyperlink text to go to the preview without re-saving the targeting.
 * You cannot do body testing in Action Network — what you have to do is set up two different emails and make sure the emails exclude each other in the targeting, and send them at about the same time.
 * If the reply-to field is blank, fill in team@fightforthefuture.org. That said, it's likely if it's blank you have not set your default page to FFTF, which you should (your profile page has that option).
 
-#Email sending schedule and targeting specifics#
+#Email sending schedule and targeting specifics for each step#
+
+*Follow these instructions carefully.*
+
+**Definitions**
 
 Active = Opened in last 180 days
-Recent = subscribed in last 30 days
+Recent subs = subscribed in last 30 days
 Outer tier = Opened in last 270 days
 Last tier = rest of list
 
-1. Test to 20k chunks of active minus recent subscribed. If meet threshold, go to step 2.
+1. Test best (your guess) subject and content to 20k chunk of active list. If meets threshold, go to step 2.
 
-   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag, "seed list" tag; Random limit: 20k
+   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag; Random limit: 20k
 
-2.  Do subject test to 20k chunks of active minus recent. If meet threshold, go to step 3. 
+Also, duplicate the exact email and send to the "seed list" tag.  
 
-   Targeting: same,  Exclude - Emails: choose specific previous test email, Random limit: 20k per subject
+AFTER 1 HOUR, go to the "thresholds and goals" tab [here](https://docs.google.com/spreadsheets/d/1HcLcqU02o597SZo8JecWIeIZuT-TO9BKLTKQweQGLRo/edit#gid=1600928709)and enter in the results to the far right. Pro tip: Set a phone alarm so you don't lose track of time.  And if you're not ready to analyze results, take a quick screen shot. If your email exceeds thresholds, send further. If it doesn't or if it's close, abandon or make tweaks and test again. 
 
-3.  Send best subject and content to rest of active minus recent, go to step 4. 
+2.  Assuming your email meets the 1 hour threshold, duplicate and exclude the previous email to run a subject test. Target another chunk of the active minus recent (10-20k chunk per subject and depending on how fast you need results - more emails will give you data likely to be statistically significant sooner). Check back in an hour.  If the email continues to meet thresholds, go to step 3. 
 
-   Targeting: same,  Exclude - Emails: choose specific previous test emails, Random limit: 20k
+   Targeting: same,  Exclude - Emails: previous test email, Random limit: 10-20k per subject
+
+*To see data on subject test, click manage email and then hit subject button.  Look for both opens and clicks.  This M+R [tool](http://www.mrss.com/toolshed/chi-squared-test-2/) will help you to confirm that the results from the best are statistically better than the next best performing.*  
+
+3.  From the subject data page, duplicate and exclude the winning subject email, and send to rest of active minus recent, then go to step 4. 
+
+*If you want to test two different versions of content that would be step 3.1. Use the winning subject and send to two different chunks of the active list.*  
+
+   Targeting: same,  Exclude - Emails: ALL previous test emails, Random limit: 20k
 
 4.  Send to 20k chunk of recent with a topper on introducing new issue area for any particularly large chunk of new subscribers in a different issue area. If meet threshold, go to step 5. 
 
-   Targeting: Include - Subscription date 30 days or less, Exclude: choose specific previous test emails, Random limit: 20k
+   Targeting: Include - Subscription date 30 days or less, Exclude: ALL previous test emails, Random limit: 20k
 
 5.  Send to rest of recent. 
 
