@@ -24,6 +24,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
 3. **Hit “Save and Target Your Email”**
 4. **Targeting time! Here are the basics:**
+*Read this to understand basics. More on the order in which to test and send below*
 
    * We want to send to people who have engaged with us recently, because it makes it less likely that folks are spam traps.
 
