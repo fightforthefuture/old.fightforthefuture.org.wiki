@@ -1,4 +1,4 @@
-*This page covers four parts: loading a new email, targeting, reviewing stats, and duplicating a previous email either as the winner of a subject test or as a kicker.*
+*This page covers four parts: loading a new email, reviewing stats, duplicating a previous email either as the winner of a subject test or as a kicker, and step by step documentation for rolling through the list and targeting.*
 
 #Loading a new email!#
 
@@ -7,6 +7,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 1. **Hover over the “Start Organizing” dropdown and click “Create Email.”**
 
    ![](http://fightforthefuture.github.io/img/documentation/click-create-email.png)
+
 
 2. **Add a subject line, sender, and enter the body content!**
 
@@ -22,15 +23,17 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
    If you want your link to look like a button, [see this wiki page on buttons in emails!](https://github.com/fightforthefuture/fightforthefuture.github.io/wiki/Buttons)
 
+
 3. **Hit “Save and Target Your Email”**
+
 
 4. **Targeting time! Here are the basics:**
 
-*Read this to understand basics of how to target within Action Network. For more details on how to target and the order in which to test and rollout SEE below.*
+   *Read this to understand basics of how to target within Action Network. For step by step documentation on how to target and rolling through the list SEE below.*
 
    * We want to send to people who have engaged with us recently, because it improves our deliverability.
 
-   * We want to email recent sign ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
+   * We want to email recent sign-ups, because we want to make sure they engage with us as soon as possible — the longer we wait, the less likely they are to engage.
 
    * We want to use our best content to re-engage the less active part of our list.  
 
@@ -43,6 +46,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
       If you would like to do something that doesn’t follow that guideline, you need to use a query — which lets you set up operators however you want.
       
       **More info on ActionNetwork targeting is available [here](http://help.actionnetwork.org/hc/en-us/articles/203846575-Targeting-your-email).**
+
 
 5. **If you’re running a test, select a “random limit.”**
 
@@ -64,6 +68,7 @@ You have to duplicate the email and set target to just the seed list (otherwise 
 
    On a related note, don’t hit the back button while you’re working on an email. Ever. Use the links at the top of the page to navigate to the part you want to edit. It works to do the targeting and then hit the "write" link at the top to make further edits. When you do this, you need to click back through targeting, but you don't need to re-calculate.  
 
+
 8. **DOUBLE CHECK EVERYTHING.**
 
    Send a proof to yourself, and read it to catch any typos or weird phrasings. Double check the links. Open it on your phone and do the same. Then send it to another member of the team, and have one of them give the email a final proof. Once those things happen, 
@@ -71,6 +76,7 @@ You have to duplicate the email and set target to just the seed list (otherwise 
    Check the targeting at the bottom, and make sure it looks right.
    
    ![](http://fightforthefuture.github.io/img/documentation/final-targeting-page.png)
+
 
 9. **Hit send.** 
 
@@ -90,54 +96,6 @@ If you use the WYSIWYG editor, you’ll lose almost all your formatting when you
 * You cannot do body testing in Action Network — what you have to do is set up two different emails and make sure the emails exclude each other in the targeting, and send them at about the same time.
 * If the reply-to field is blank, fill in team@fightforthefuture.org. That said, it's likely if it's blank you have not set your default page to FFTF, which you should (your profile page has that option).
 
-#Email sending schedule and targeting specifics for each step#
-
-*Follow these instructions carefully.*
-
-**Definitions**
-
-Active = Opened in last 180 days
-Recent subs = subscribed in last 30 days
-Outer tier = Opened in last 270 days
-Last tier = rest of list
-
-1. Test best (your guess) subject and content to 20k chunk of active list. If meets threshold, go to step 2.
-
-   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag; Random limit: 20k
-
-Also, duplicate the exact email and send to the "seed list" tag.  
-
-AFTER 1 HOUR, go to the "thresholds and goals" tab [here](https://docs.google.com/spreadsheets/d/1HcLcqU02o597SZo8JecWIeIZuT-TO9BKLTKQweQGLRo/edit#gid=1600928709)and enter in the results to the far right. Pro tip: Set a phone alarm so you don't lose track of time.  And if you're not ready to analyze results, take a quick screen shot. If your email exceeds thresholds, send further. If it doesn't or if it's close, abandon or make tweaks and test again. 
-
-2.  Assuming your email meets the 1 hour threshold, duplicate and exclude the previous email to run a subject test. Target another chunk of the active minus recent (10-20k chunk per subject and depending on how fast you need results - more emails will give you data likely to be statistically significant sooner). Check back in an hour.  If the email continues to meet thresholds, go to step 3. 
-
-   Targeting: same,  Exclude - Emails: previous test email, Random limit: 10-20k per subject
-
-*To see data on subject test, click manage email and then hit subject button.  Look for both opens and clicks.  This M+R [tool](http://www.mrss.com/toolshed/chi-squared-test-2/) will help you to confirm that the results from the best are statistically better than the next best performing.*  
-
-3.  From the subject data page, duplicate and exclude the winning subject email, and send to rest of active minus recent, then go to step 4. 
-
-*If you want to test two different versions of content that would be step 3.1. Use the winning subject and send to two different chunks of the active list.*  
-
-   Targeting: same,  Exclude - Emails: ALL previous test emails, Random limit: 20k
-
-4.  Send to 20k chunk of recent with a topper on introducing new issue area for any particularly large chunk of new subscribers in a different issue area. If meet threshold, go to step 5. 
-
-   Targeting: Include - Subscription date 30 days or less, Exclude: ALL previous test emails, Random limit: 20k
-
-5.  Send to rest of recent. 
-
-   Targeting: Include - Subscription date 30 days or less, Exclude: choose specific previous test emails
-
-6.  Send 20k chunk to outer tier (opens in last 9 months) with topper for issue area if there are clear issue area chunks. If meet threshold, send to rest of outer tier in 40k chunks/day on days we're not sending to active list (this is our rooting out spam trap plan). If meet threshold, go to step g. 
-
-   Targeting: Haven’t looked at best way to do opened in last 9 months yet
-
-7.  Test to rest of list in 20k chunk/day with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list in 40k chunk/day.  
-
-   Targeting: Include - Tags: issue and donor issue, Exclude: choose specific previous test emails, Random limit: 20k
-
-Success in touching all of the list!
 
 #Looking at the stats from an email! How’s it doing?#
 
@@ -172,18 +130,72 @@ So you ran a test, have a winner that’s statistically significant, and want to
 **DUPLICATING A SPECIFIC SUBJECT LINE:**
 
 1. Go to the subject line test on the email (manage group → emails & reports → “manage” the email → Subject line testing tab — more detailed steps are above in the stats bit)
-2. Find the winning subject line, and hit duplicate!
-3. Adjust targeting — the baseline is that you want to exclude everyone who already got the email. So in the exclude column, go to "email" and select the subject line test. All the subject lines were rolled into one email, so you only have to select one email.
-4. Proof the new email, run it by Tiff or Holmes, and hit send.
+2. Find the winning subject line, and hit duplicate and exclude!
+3. Check targeting — the baseline is that you want to exclude everyone who already got the email. So in the exclude column, go to "email" and select the subject line test. All the subject lines were rolled into one email, so you only have to select one email.
+4. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorixed to send.
 
 **DUPLICATING A WHOLE EMAIL**
 
 1. Go to “Emails & Reports” and hit “duplicate!”
 2. Adjust targeting — depending on who you're sending the kicker to, this will vary. Usually, though, we go to "email openers" and exclude people who opened the original email. Sometimes, we're kicking to everyone who didn't sign a particular petition, in which case you go to "actions" and select the petition.
-3. Proof the new email, run it by Tiff or Holmes, and hit send.
+3. Proof the new email, run it by someone else on the team, and ask Sarah, Holmes or Tiff to send, unless you are authorixed to send.
 
 **Pitfalls.**
 
 * The targeting. Don’t forget to exclude folks who should be excluded. It’s easy to do. Don’t forget.
-* If you clone a subject line winner from the actions & reports tab, rather than the subject line stats tab on the emails manage page, you will duplicate all the subject lines into the new email. You probably don’t want to send an identical test again.
+* If you duplicate a subject line winner from the actions & reports tab, rather than the subject line stats tab on the emails manage page, you will duplicate all the subject lines into the new email. You probably don’t want to send an identical test again.
 * Don’t forget to change the name of the email! You want to be able to tell different emails, targets, etc apart easily without having to click into the manage section of the email.
+
+#Email sending schedule and targeting specifics for each step#
+
+*This is step by step documentation for sending and targeting*
+
+**Definitions**
+
+Active = Opened in last 180 days
+
+Recent subs = subscribed in last 30 days
+
+Outer tier = Opened in last 270 days
+
+Last tier = rest of list
+
+1. Test best (your guess) subject and content to 20k chunk of active list. If meets threshold, go to step 2.
+
+   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag; Random limit: 20k
+
+   Also, duplicate the exact email and send to the "seed list" tag.  
+
+   AFTER 1 HOUR, go to the "thresholds and goals" tab [here](https://docs.google.com/spreadsheets/d/1HcLcqU02o597SZo8JecWIeIZuT-TO9BKLTKQweQGLRo/edit#gid=1600928709)and enter in the results to the far right. Pro tip: Set a phone alarm so you don't lose track of time.  And if you're not ready to analyze results, take a quick screen shot. If your email exceeds thresholds, send further. If it doesn't or if it's close, abandon or make tweaks and test again. KEEP IN MIND that clicks include unsubs so to get a true click rate you need to subtract unsubscribes.
+
+
+2.  Assuming your email meets the 1-hour threshold, duplicate and exclude the previous email to run a subject test. Target another chunk of the active minus recent (10-20k chunk per subject and depending on how fast you need results - more emails will give you data likely to be statistically significant sooner). Check back in an hour.  If the email continues to meet thresholds, go to step 3. 
+
+   Targeting: same,  Exclude - Emails: previous test email, Random limit: 10-20k per subject
+
+   To see data on subject test, click manage email and then hit subject button.  Look for both opens and clicks.  Use the M+R [tool](http://www.mrss.com/toolshed/chi-squared-test-2/) to help you to confirm that the results from the best are statistically better than the next best performing.
+
+
+3.  From the subject data page, duplicate and exclude the winning subject email, and send to rest of active minus recent, then go to step 4. 
+
+   *If you want to test two different versions of content that would be step 3.1. Use the winning subject and send to two different chunks of the active list.*  
+
+   Targeting: same,  Exclude - Emails: ALL previous test emails, Random limit: none
+
+
+4.  Duplicate and exclude email to send to recent subs with a more basic intro for email. For any particularly large chunk of new subscribers in a different issue area, add a topper that intros the new issue area specifically, and relates it the issue they joined on if possible. If you have a big chunk, send a smaller test first to see if it meets threshold.  Then go to step 5. 
+
+   Targeting: Include - Subscription date 30 days or less, Exclude: ALL previous test emails, Random limit: 20k
+
+
+5.  Duplicate and exclude to send a 20K chunk to outer tier (opens in last 9 months) with topper for issue area if there are clear issue area chunks i.e. send a TPP email to copyright tags. If it meets threshold, send to rest of outer tier. 
+
+   Targeting: Haven’t looked at best way to do opened in last 9 months yet
+
+
+6.  Duplicate and exclude to send to a 20k chunk with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list.
+
+   Targeting: Include - Tags: issue and donor issue, Exclude: choose specific previous test emails, Random limit: 20k
+
+
+Success in touching all of the list!
