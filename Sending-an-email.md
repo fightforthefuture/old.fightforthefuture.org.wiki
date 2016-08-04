@@ -6,7 +6,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
 1. **Hover over the “Start Organizing” dropdown and click “Create Email.”**
 
-   ![](http://fightforthefuture.github.io/img/documentation/click-create-email.png)
+   ![](https://s3.fightforthefuture.org/img/documentation/click-create-email.png)
 
 
 2. **Add a subject line, sender, and enter the body content!**
@@ -57,7 +57,7 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
 
 6. **Include full seed list with each send.**
 
-You have to duplicate the email and set target to just the seed list (otherwise any kind of limiting of targets won't send to full seed list) and send this email right after sending your normal email. This lets us see inbox placement in return path. i know this sucks. 
+   You have to duplicate the email and set target to just the seed list (otherwise any kind of limiting of targets won't send to full seed list) and send this email right after sending your normal email. This lets us see inbox placement in return path. i know this sucks. 
 
 
 7. **Hit “Save, Preview, and Send.”**
