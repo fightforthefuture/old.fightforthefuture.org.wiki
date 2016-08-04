@@ -1,4 +1,4 @@
-*This page covers three parts: loading a new email, reviewing stats, and duplicating a previous email either as the winner of a subject test or as a kicker.*
+*This page covers four parts: loading a new email, targeting, reviewing stats, and duplicating a previous email either as the winner of a subject test or as a kicker.*
 
 #Loading a new email!#
 
