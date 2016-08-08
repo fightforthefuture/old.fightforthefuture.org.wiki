@@ -190,9 +190,10 @@ Also, duplicate the exact email and send to the "seed list" tag.
 
 5.  Duplicate and exclude to send a 20K chunk to outer tier (opens in last 9 months) with topper for issue area if there are clear issue area chunks i.e. send a TPP email to copyright tags. If it meets threshold, send to rest of outer tier. 
 
-   Targeting: Haven’t looked at best way to do opened in last 9 months yet
+   Targeting: Include - open activity: 1 in last 270 days, Exclude: ALL previous emails, Random limit: none
 
 Also, duplicate the exact email and send to the "seed list" tag.  
+
 
 6.  Duplicate and exclude to send to a 20k chunk with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list.
 
