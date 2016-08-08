@@ -162,9 +162,7 @@ Last tier = rest of list
 
 1. Test best (your guess) subject and content to 20k chunk of active list. If meets threshold, go to step 2.
 
-   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "Get less emails" tag; Random limit: 20k
-
-   Also, duplicate the exact email and send to the "seed list" tag.  
+   Targeting: Include - open activity: 1 in last 180; Exclude - Subscription date: 30 days or less, "seed list" tag, "Get less emails" tag; Random limit: 20k
 
    AFTER 1 HOUR, go to the "thresholds and goals" tab [here](https://docs.google.com/spreadsheets/d/1HcLcqU02o597SZo8JecWIeIZuT-TO9BKLTKQweQGLRo/edit#gid=1600928709)and enter in the results to the far right. Pro tip: Set a phone alarm so you don't lose track of time.  And if you're not ready to analyze results, take a quick screen shot. If your email exceeds thresholds, send further. If it doesn't or if it's close, abandon or make tweaks and test again. KEEP IN MIND that clicks include unsubs so to get a true click rate you need to subtract unsubscribes.
 
@@ -180,6 +178,8 @@ Last tier = rest of list
 
    *If you want to test two different versions of content that would be step 3.1. Use the winning subject and send to two different chunks of the active list.*  
 
+Also, duplicate the exact email and send to the "seed list" tag.  
+
    Targeting: same,  Exclude - Emails: ALL previous test emails, Random limit: none
 
 
@@ -192,10 +192,12 @@ Last tier = rest of list
 
    Targeting: Haven’t looked at best way to do opened in last 9 months yet
 
+Also, duplicate the exact email and send to the "seed list" tag.  
 
 6.  Duplicate and exclude to send to a 20k chunk with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list.
 
    Targeting: Include - Tags: issue and donor issue, Exclude: choose specific previous test emails, Random limit: 20k
 
+Also, duplicate the exact email and send to the "seed list" tag.  
 
 Success in touching all of the list!
