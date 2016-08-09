@@ -47,6 +47,9 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
       
       **More info on ActionNetwork targeting is available [here](http://help.actionnetwork.org/hc/en-us/articles/203846575-Targeting-your-email).**
 
+      **More info on our own internal targeting practices is available at the bottom of this document.**
+
+
 
 5. **If you’re running a test, select a “random limit.”**
 
