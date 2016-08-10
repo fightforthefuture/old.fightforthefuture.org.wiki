@@ -27,5 +27,6 @@
   - [[Editing a petition]]
   - [[Free Progress]]
 4. [[Sending An Email]]
+  - [[Email sending schedule and targeting specifics for each step]]
   - [[Building Links]]
   - [[Buttons]]
