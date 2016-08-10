@@ -19,7 +19,7 @@ Last tier = rest of list
    AFTER 1 HOUR, go to the "thresholds and goals" tab [here](https://docs.google.com/spreadsheets/d/1HcLcqU02o597SZo8JecWIeIZuT-TO9BKLTKQweQGLRo/edit#gid=1600928709)and enter in the results to the far right. Pro tip: Set a phone alarm so you don't lose track of time.  And if you're not ready to analyze results, take a quick screen shot. If your email exceeds thresholds, send further. If it doesn't or if it's close, abandon or make tweaks and test again. KEEP IN MIND that clicks include unsubs so to get a true click rate you need to subtract unsubscribes.
 
 
-2.  Assuming your email meets the 1-hour threshold, duplicate and exclude the previous email to run a subject test. Target another chunk of the active minus recent (10-20k chunk per subject and depending on how fast you need results - more emails will give you data likely to be statistically significant sooner). Check back in an hour.  If the email continues to meet thresholds, go to step 3. 
+2.  Assuming your email meets the 1-hour threshold, duplicate and exclude the previous email to run a subject test. Target another chunk of the active minus recent (10k per subject usually does the trick, you can get statistical significance, you could send to 20k chunk per subject if you need faster results - more emails will give you data likely to be statistically significant sooner). Check back in an hour.  If the email continues to meet thresholds, go to step 3. 
 
    Targeting: same,  Exclude - Emails: previous test email, Random limit: 10-20k per subject
 
