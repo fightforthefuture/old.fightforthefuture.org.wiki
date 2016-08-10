@@ -58,9 +58,9 @@ So you wrote an email in google docs, got some people’s eyes on it, and now yo
    If you’ve already run the tests you want, leave this blank and it will go to everyone within the universe.
 
 
-6. **Include full seed list with each send.**
+6. **How and when to include the seed list.**
 
-   You have to duplicate the email and set target to just the seed list (otherwise any kind of limiting of targets won't send to full seed list) and send this email right after sending your normal email. This lets us see inbox placement in return path. i know this sucks. 
+   We have a limited number of seed list sends to Return Path and we don't necessarily need to check deliverability on every send.  Send to the seed list when you send to a big chunk of the active list and also when you send to a segment of the inactive list.  You have to duplicate the email and set target to just the seed list (otherwise any kind of limiting of targets won't send to full seed list) and send this email right after sending your normal email. This lets us see inbox placement in return path. i know this sucks. 
 
 
 7. **Hit “Save, Preview, and Send.”**
