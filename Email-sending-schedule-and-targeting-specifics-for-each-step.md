@@ -53,6 +53,7 @@ Also, duplicate the exact email and send to the "seed list" tag.
 
 ADD TAGS
 INACTIVE THRESHOLD
+ADD SOMETHING ON WHEN TO SEND TO ACTION TAKERS
 
 Also, duplicate the exact email and send to the "seed list" tag.  
 
