@@ -8,7 +8,7 @@ Active = Opened in last 180 days
 
 Recent subs = subscribed in last 30 days
 
-Outer tier = Opened in last 270 days
+Outer tier = Opened in 181 - 360 days
 
 Last tier = rest of list
 
@@ -50,6 +50,9 @@ Also, duplicate the exact email and send to the "seed list" tag.
 6.  Duplicate and exclude to send to a 20k chunk with topper for issue area if there is a clear distinction/big chunks, if ok go to rest of rest of list.
 
    Targeting: Include - Tags: issue and donor issue, Exclude: choose specific previous test emails, Random limit: 20k
+
+ADD TAGS
+INACTIVE THRESHOLD
 
 Also, duplicate the exact email and send to the "seed list" tag.  
 
