@@ -36,7 +36,7 @@ From the subject data page, duplicate and exclude the winning subject email, and
    3.a. **CONTENT TESTS**
 If you want to test two different versions of content that would be step 3.1. Use the winning subject and send to two different chunks of the active list.*  
 
-Also, duplicate the exact email and send to the "seed list" tag.  
+   Also, duplicate the exact email and send to the "seed list" tag.  
 
    **Targeting**: same,  Exclude - Emails: ALL previous test emails, Random limit: none
 
@@ -52,6 +52,6 @@ Duplicate and exclude to send a 20K chunk to inactive list with topper for issue
 
    **Targeting**: Include - open activity: 1 in last 270 days, Exclude: ALL previous emails, Random limit: none
 
-Also, duplicate the exact email and send to the "seed list" tag.  
+   Also, duplicate the exact email and send to the "seed list" tag.  
 
 Success in touching all of the list!
